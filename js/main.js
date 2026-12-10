@@ -196,11 +196,12 @@ const navItems = document.querySelectorAll(
 
   if (typedText) {
     const phrases = [
-      "Machine Learning",
+      "Systems Analysis",
+      "IT Audit & Governance",
       "Data Analytics",
-      "Fullstack Developer",
-      "Digital Innovation",
-      "Business Analyst"
+      "Machine Learning",
+      "Fullstack Development",
+      "Project Management"
     ];
 
     let phraseIndex = 0;
